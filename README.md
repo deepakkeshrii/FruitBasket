@@ -2,6 +2,18 @@
 
 FruitBasket is a full-stack fruit commerce application for retail and wholesale customers, with staff tools for managing orders, inventory, orchard harvests, procurement, and delivery.
 
+## Contents
+
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Project structure](#project-structure)
+- [Requirements](#requirements)
+- [Run locally](#run-locally)
+- [Useful commands](#useful-commands)
+- [Architecture and security](#architecture-and-security)
+- [API](#api)
+- [Current limitations](#current-limitations)
+
 ## Features
 
 - Retail storefront, product search, cart, checkout, and cash-on-delivery orders.
@@ -25,7 +37,6 @@ FruitBasket is a full-stack fruit commerce application for retail and wholesale 
 ```text
 backend/    Express API, database migrations, seed scripts, and tests
 frontend/   Next.js storefront and admin application
-docs/       REST API reference
 ```
 
 ## Requirements
@@ -71,18 +82,9 @@ Open `http://localhost:3000`. The frontend's `BACKEND_URL` defaults to `http://l
 
 The first build may need internet access to download the configured Google Fonts.
 
-## Demo accounts
+## Demo data
 
-`npm run db:setup` seeds demo data for local development. Demo users use the password configured by `SEED_DEFAULT_PASSWORD` in `backend/.env` (the example value is `FruitBasket@123`).
-
-| Role | Example email |
-|---|---|
-| Retail customer | `customer@example.com` |
-| Approved wholesale customer | `wholesale@example.com` |
-| Super admin | `superadmin@fruitbasket.test` |
-| Delivery staff | `delivery@fruitbasket.test` |
-
-These are public demo credentials. Use them only with local demo data; never seed demo accounts into a production database. The API refuses to seed when `NODE_ENV=production`.
+`npm run db:setup` adds sample data for local development. Seeded users share the password configured by `SEED_DEFAULT_PASSWORD` in your private `backend/.env`; choose your own value rather than publishing or reusing a demo password. Seeded accounts are for local testing only. The API refuses to seed when `NODE_ENV=production`.
 
 ## Useful commands
 
@@ -119,9 +121,9 @@ The test setup recreates a separate database named `fruitbasket_test` by default
 
 Keep `.env` and `.env.local` files private. They are ignored by Git; commit the `.env.example` templates instead. If a credential is ever committed, revoke or rotate it—removing the file alone does not remove it from Git history.
 
-## API reference
+## API
 
-See [docs/API.md](docs/API.md) for endpoint details, request validation, authentication, CSRF requirements, and error formats.
+The REST API is served under `/api/v1`; its health endpoint is `GET /api/v1/health`. Routes are defined in [`backend/src/routes/index.ts`](backend/src/routes/index.ts), with request validation in `backend/src/validators/`.
 
 ## Current limitations
 
