@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets and local config (copy .env.example to create these)
+.env*
+!.env.example
+
+# Uploaded product images (the folders are kept with .gitkeep)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/uploads/products/*
+!backend/uploads/products/.gitkeep
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+
+# Documentation (kept local)
+/docs/

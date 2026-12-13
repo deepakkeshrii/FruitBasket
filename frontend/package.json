@@ -1,0 +1,26 @@
+{
+  "name": "fruitbasket-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p 3000",
+    "build": "next build --webpack",
+    "start": "next start -p 3000",
+    "typecheck": "tsc --noEmit",
+    "generate:images": "node scripts/generate-fruit-images.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "sass": "^1.108.2",
+    "typescript": "5.9"
+  }
+}

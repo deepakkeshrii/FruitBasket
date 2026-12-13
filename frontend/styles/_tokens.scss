@@ -1,0 +1,71 @@
+// FruitBasket design tokens — fed into Bootstrap before it is compiled.
+$fb-orchard: #1f5d3a; // brand green, headings
+$fb-leaf: #3b8a4e; // actions
+$fb-leaf-dark: #2f7341;
+$fb-cream: #faf6ec; // soft sections
+$fb-mist: #e7f0e5; // green tints
+$fb-apple: #c2362f; // discounts / sale only
+$fb-ink: #1b2a21; // text
+$fb-muted: #5d6b62;
+$fb-line: #e3e7df;
+$fb-gold: #d9a521;
+
+$primary: $fb-leaf;
+$secondary: #6c7a70;
+$success: #2f7d46;
+$danger: $fb-apple;
+$warning: #e0a526;
+$info: #2f7f93;
+$light: $fb-cream;
+$dark: $fb-ink;
+
+$body-color: $fb-ink;
+$body-bg: #ffffff;
+$border-color: $fb-line;
+$link-color: $fb-orchard;
+$link-hover-color: $fb-leaf;
+$link-decoration: none;
+
+$font-family-sans-serif: var(--font-body), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+$headings-font-family: var(--font-display), var(--font-body), system-ui, sans-serif;
+$headings-font-weight: 700;
+$headings-color: $fb-orchard;
+$headings-line-height: 1.15;
+$font-size-base: 1rem;
+$line-height-base: 1.55;
+// Type scale (~1.25 ratio)
+$h1-font-size: 2.75rem;
+$h2-font-size: 2rem;
+$h3-font-size: 1.5rem;
+$h4-font-size: 1.25rem;
+$h5-font-size: 1.0625rem;
+$h6-font-size: 0.9375rem;
+
+$border-radius: 0.625rem;
+$border-radius-sm: 0.5rem;
+$border-radius-lg: 1rem;
+$border-radius-xl: 1.5rem;
+$border-radius-pill: 50rem;
+
+$btn-font-weight: 600;
+$btn-padding-y: 0.6rem;
+$btn-padding-x: 1.15rem;
+$btn-padding-y-lg: 0.8rem;
+$btn-padding-x-lg: 1.6rem;
+$input-padding-y: 0.6rem;
+$input-padding-x: 0.85rem;
+$input-border-color: #d5dcd2;
+$input-focus-border-color: $fb-leaf;
+$input-btn-focus-color: rgba($fb-leaf, 0.25);
+$form-label-font-weight: 600;
+$form-label-margin-bottom: 0.35rem;
+
+$card-border-color: $fb-line;
+$card-cap-bg: #fff;
+$table-cell-padding-y: 0.7rem;
+$table-cell-padding-x: 0.75rem;
+$table-th-font-weight: 600;
+$box-shadow-sm: 0 1px 2px rgba(27, 42, 33, 0.06);
+$box-shadow: 0 6px 24px rgba(31, 93, 58, 0.08);
+$enable-shadows: false;
+$enable-negative-margins: true;
