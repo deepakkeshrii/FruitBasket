@@ -13,6 +13,7 @@ function serverConnection(database?: string) {
     user: env.DB_USER,
     password: env.DB_PASSWORD,
     database,
+    ssl: env.dbSsl ? { minVersion: 'TLSv1.2' } : undefined,
     charset: 'utf8mb4_unicode_ci',
     multipleStatements: false,
   });

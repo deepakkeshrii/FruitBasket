@@ -2,8 +2,10 @@
 -- A review can only be written by a customer who received the product (see reviewService).
 
 ALTER TABLE products
-  ADD COLUMN rating_average DECIMAL(3,2) NOT NULL DEFAULT 0 AFTER is_seasonal,
-  ADD COLUMN rating_count   INT UNSIGNED NOT NULL DEFAULT 0 AFTER rating_average;
+  ADD COLUMN rating_average DECIMAL(3,2) NOT NULL DEFAULT 0 AFTER is_seasonal;
+
+ALTER TABLE products
+  ADD COLUMN rating_count INT UNSIGNED NOT NULL DEFAULT 0 AFTER rating_average;
 
 CREATE TABLE product_reviews (
   id               INT UNSIGNED NOT NULL AUTO_INCREMENT,
