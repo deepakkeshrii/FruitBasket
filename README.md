@@ -2,6 +2,10 @@
 
 FruitBasket is a full-stack fruit commerce application for retail and wholesale customers, with staff tools for managing orders, inventory, orchard harvests, procurement, and delivery.
 
+## Live demo
+
+Explore the deployed storefront: [fruitbaskets.vercel.app](https://fruitbaskets.vercel.app/).
+
 ## Contents
 
 - [Features](#features)
